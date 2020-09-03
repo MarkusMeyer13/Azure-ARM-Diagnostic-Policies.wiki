@@ -1,3 +1,9 @@
 # Links
 
+[az deployment sub create](https://docs.microsoft.com/en-us/cli/azure/deployment/sub?view=azure-cli-latest#az-deployment-sub-create)
+
+[New-AzDeployment](https://docs.microsoft.com/en-us/powershell/module/az.resources/new-azdeployment?view=azps-4.6.1)
+
+[Create a Log Analytics workspace in the Azure portal](https://docs.microsoft.com/en-us/azure/azure-monitor/learn/quick-create-workspace)
+
 
